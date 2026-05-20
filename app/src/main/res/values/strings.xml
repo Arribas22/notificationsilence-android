@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">Notification Silence</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_schedule">Horarios</string>
+    <string name="nav_log">Registro</string>
+
+    <!-- Onboarding / permisos -->
+    <string name="permission_needed_title">Acceso a notificaciones requerido</string>
+    <string name="permission_needed_body">Esta app necesita leer tus notificaciones para poder bloquearlas según el horario. No almacenamos el contenido de ninguna notificación.</string>
+    <string name="permission_go_to_settings">Ir a ajustes</string>
+    <string name="permission_cancel">Ahora no</string>
+
+    <!-- Apps screen -->
+    <string name="apps_title">Apps bloqueadas</string>
+    <string name="apps_search_hint">Buscar app…</string>
+    <string name="apps_empty">No has bloqueado ninguna app todavía.\nActiva el interruptor de las que quieres silenciar.</string>
+    <string name="apps_blocked_count">%d app(s) en bloqueo activo</string>
+
+    <!-- Schedule screen -->
+    <string name="schedule_title">Horarios de bloqueo</string>
+    <string name="schedule_add">Añadir horario</string>
+    <string name="schedule_empty">Sin horarios configurados.\nPulsa + para añadir uno.</string>
+    <string name="schedule_all_day">Todo el día</string>
+    <string name="schedule_dialog_title_new">Nuevo horario</string>
+    <string name="schedule_dialog_title_edit">Editar horario</string>
+    <string name="schedule_label_hint">Nombre (ej. Noche, Trabajo…)</string>
+    <string name="schedule_start">Inicio</string>
+    <string name="schedule_end">Fin</string>
+    <string name="schedule_days">Días</string>
+    <string name="schedule_save">Guardar</string>
+    <string name="schedule_delete">Eliminar</string>
+    <string name="day_mon">L</string>
+    <string name="day_tue">M</string>
+    <string name="day_wed">X</string>
+    <string name="day_thu">J</string>
+    <string name="day_fri">V</string>
+    <string name="day_sat">S</string>
+    <string name="day_sun">D</string>
+
+    <!-- Log screen -->
+    <string name="log_title">Registro de bloqueos</string>
+    <string name="log_empty">Todavía no se ha bloqueado ninguna notificación.</string>
+    <string name="log_clear">Borrar registro</string>
+    <string name="log_blocked_at">Bloqueada a las %s</string>
+
+    <!-- Premium -->
+    <string name="premium_title">Notification Silence Pro</string>
+    <string name="premium_desc">Sin anuncios · Horarios múltiples · Estadísticas detalladas</string>
+    <string name="premium_buy">Obtener Pro — 1,99 €</string>
+    <string name="premium_restore">Restaurar compra</string>
+    <string name="premium_active">✓ Pro activo</string>
+</resources>
